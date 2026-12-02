@@ -1,0 +1,106 @@
+/* SDBO Market v2.6.3 — Daiko-like coral strip with optional social icons.
+   No inline script or third-party font/CDN. Compatible with the existing CSP. */
+.sdbo-promo {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,3fr) minmax(0,1fr);
+  align-items:center;
+  gap:12px;
+  min-height:40px;
+  background:#bd1b36;
+  color:#fff;
+  padding:4px max(20px,calc((100% - 1400px)/2));
+  font-size:12px;
+  font-weight:650;
+  letter-spacing:0;
+  position:relative;
+  z-index:90;
+}
+.sdbo-promo-message {
+  text-align:center;
+  line-height:1.45;
+  overflow-wrap:anywhere;
+}
+.sdbo-socials {
+  display:flex;
+  flex-wrap:nowrap;
+  justify-content:flex-end;
+  align-items:center;
+  padding:0;
+  gap:2px;
+  border:0;
+  min-width:0;
+  font-size:inherit;
+}
+.sdbo-socials .sdbo-social-link {
+  border:0;
+  display:inline-flex;
+  width:32px;
+  height:32px;
+  flex:0 0 32px;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  color:white!important;
+  border-radius:8px;
+  background:transparent;
+  transition:background .15s ease,transform .15s ease;
+  outline-offset:2px;
+}
+.sdbo-social-link svg {
+  display:block;
+  width:17px;
+  height:17px;
+  pointer-events:none;
+}
+.sdbo-socials .sdbo-social-link:hover,
+.sdbo-socials .sdbo-social-link:focus-visible {
+  background:rgba(255,255,255,.20);
+  color:#fff!important;
+}
+.sdbo-socials .sdbo-social-link:focus-visible { outline:2px solid #fff; }
+.sdbo-socials .sdbo-social-link::after {
+  content:attr(data-label);
+  pointer-events:none;
+  position:absolute;
+  background:#4a1724;
+  color:#fff;
+  font-size:11px;
+  font-weight:650;
+  padding:7px 10px;
+  border-radius:7px;
+  left:50%;
+  top:calc(100% + 5px);
+  transform:translate(-50%,-5px);
+  white-space:nowrap;
+  opacity:0;
+  visibility:hidden;
+  transition:opacity .14s ease,transform .14s ease,visibility .14s ease;
+  box-shadow:0 5px 18px rgba(0,0,0,.16);
+}
+.sdbo-socials .sdbo-social-link:hover::after,
+.sdbo-socials .sdbo-social-link:focus-visible::after {
+  opacity:1;
+  visibility:visible;
+  transform:translate(-50%,0);
+}
+.store-social-settings { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px; }
+.store-social-settings label { min-width:0; }
+.store-social-settings input { width:100%; }
+/* On smaller screens keep a legible announcement and prevent the icons wrapping over it. */
+@media(max-width:800px){
+  .sdbo-promo { grid-template-columns:minmax(0,1fr) auto; padding:7px 4%; }
+  .sdbo-promo-spacer { display:none; }
+  .sdbo-promo-message { text-align:left; font-size:11px; }
+}
+@media(max-width:480px){
+  .sdbo-promo { grid-template-columns:1fr; justify-items:center; gap:3px; min-height:38px; padding:7px 10px; }
+  .sdbo-promo-message { text-align:center; font-size:10px; }
+  .sdbo-socials { justify-content:center; }
+  .sdbo-socials .sdbo-social-link { height:27px; flex-basis:29px; width:29px; }
+  .store-social-settings { grid-template-columns:1fr; }
+}
+@media(prefers-reduced-motion:reduce){ .sdbo-socials .sdbo-social-link,.sdbo-socials .sdbo-social-link::after { transition:none; }}
+
+/* v2.6.4 : same red-and-white brand as the SDBO storefront */
+.sdbo-promo{background:#cf1f3c!important;color:#fff!important}
+.sdbo-promo a,.sdbo-promo span{color:#fff}

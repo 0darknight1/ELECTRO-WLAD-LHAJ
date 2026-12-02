@@ -1,0 +1,1539 @@
+/* Bridge styling: Harmonize WooCommerce screens with SDBO Market v2.7.2 Red & White */
+.sdbo-card-tools {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+.sdbo-fav-btn {
+  border: 1px solid #efc5cf;
+  background: #fff;
+  color: #a81734;
+  border-radius: 999px;
+  padding: 6px 11px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.sdbo-fav-btn.is-fav,
+.sdbo-fav-btn:hover {
+  background: #b51a38;
+  border-color: #b51a38;
+  color: #fff;
+}
+
+/* Cart drawer layout, padding & pinned footer */
+.cart-drawer-content {
+  display: flex !important;
+  flex-direction: column !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+.sdbo-drawer-items {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px 22px;
+  flex: 1 1 auto;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.sdbo-drawer-item {
+  display: flex;
+  gap: 14px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #f2dfe4;
+  align-items: flex-start;
+}
+.sdbo-drawer-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 4px;
+}
+.sdbo-drawer-item img {
+  width: 72px;
+  height: 72px;
+  flex: 0 0 72px;
+  object-fit: contain;
+  background: #fff8fa;
+  border: 1px solid #f1dce1;
+  border-radius: 12px;
+  padding: 6px;
+}
+.sdbo-drawer-info {
+  flex: 1;
+  min-width: 0;
+}
+.sdbo-drawer-info a {
+  font-weight: 700;
+  font-size: 13.5px;
+  line-height: 1.35;
+  color: #211b1e;
+  display: block;
+}
+.sdbo-drawer-price {
+  color: #a81734;
+  font-weight: 800;
+  font-size: 14px;
+  margin: 5px 0;
+}
+.sdbo-drawer-unit {
+  font-weight: 500;
+  color: #7c6b70;
+  font-size: 11px;
+  margin-left: 4px;
+}
+.sdbo-drawer-qty {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.sdbo-drawer-qty button {
+  border: 1px solid #efc5cf;
+  background: #fff5f7;
+  color: #8c1230;
+  border-radius: 8px;
+  min-width: 30px;
+  height: 30px;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.sdbo-drawer-qty span {
+  min-width: 22px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 13px;
+}
+.sdbo-drawer-qty .sdbo-drawer-remove {
+  margin-left: auto;
+  background: none;
+  border: 0;
+  color: #9b1730;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: underline;
+  min-width: auto;
+  height: auto;
+}
+.sdbo-drawer-footer {
+  margin-top: auto;
+  padding: 18px 22px 22px;
+  background: #fff9fa;
+  border-top: 1px solid #f1cbd3;
+  flex-shrink: 0;
+}
+.sdbo-drawer-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+.sdbo-drawer-total strong {
+  color: #a81734;
+  font-size: 18px;
+  font-weight: 800;
+}
+.sdbo-drawer-cod-note {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #6a5a60;
+}
+.sdbo-drawer-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.sdbo-drawer-actions a {
+  text-align: center;
+  padding: 12px 10px !important;
+  white-space: nowrap;
+}
+
+/* Mobile navigation link & sticky mobile header + floating Cart Bar */
+.mobile-only-nav-link {
+  display: none !important;
+}
+.sdbo-mobile-cart-fab {
+  display: none;
+}
+@media (max-width: 900px) {
+  .site-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 120 !important;
+    box-shadow: 0 4px 18px rgba(130, 18, 42, 0.08);
+  }
+  .sdbo-mobile-cart-fab:not([hidden]) {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    position: fixed;
+    left: 14px;
+    bottom: 14px;
+    z-index: 140;
+    background: linear-gradient(135deg, #c91f3d, #94142c);
+    color: #fff !important;
+    border: 2px solid #fff;
+    border-radius: 999px;
+    padding: 11px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: 0 12px 28px rgba(138, 16, 42, 0.36);
+    max-width: calc(100vw - 92px);
+  }
+  .sdbo-mobile-cart-fab .fab-cart-badge {
+    background: #fff;
+    color: #a81734;
+    border-radius: 999px;
+    min-width: 22px;
+    height: 22px;
+    padding: 0 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: 800;
+  }
+  .sdbo-mobile-cart-fab .fab-cart-label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .sdbo-mobile-cart-fab strong {
+    color: #fff;
+    font-weight: 800;
+  }
+  /* Keep assistant button compact on bottom-right so it never overlaps the floating cart bar */
+  .assistant-launcher {
+    right: 14px !important;
+    bottom: 14px !important;
+    padding: 12px 14px !important;
+    z-index: 140 !important;
+  }
+  .assistant-launcher span:last-child {
+    display: none !important;
+  }
+  /* Lift compare bar above the floating cart & assistant buttons on mobile */
+  .compare-bar {
+    bottom: 72px !important;
+  }
+}
+@media (max-width: 760px) {
+  .header-inner {
+    padding: 10px 0 !important;
+    gap: 10px !important;
+  }
+  .brand {
+    font-size: 16px !important;
+    gap: 8px !important;
+  }
+  .brand img.store-logo,
+  .brand-mark {
+    width: 38px !important;
+    height: 38px !important;
+  }
+  .brand small {
+    display: none !important;
+  }
+  .smart-search input {
+    padding: 10px 14px !important;
+    font-size: 13px !important;
+  }
+  .smart-search button {
+    min-height: 38px !important;
+    min-width: 44px !important;
+  }
+  .menu-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 5px;
+    background: #fff0f3 !important;
+    border: 1px solid #efc5cf !important;
+    color: #8c1230 !important;
+    font-weight: 700 !important;
+    font-size: 12px !important;
+    padding: 8px 12px !important;
+    border-radius: 10px !important;
+  }
+  #mainnav {
+    display: none !important;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff !important;
+    border-top: 1px solid #f1d8de !important;
+    border-bottom: 2px solid #e12b4b !important;
+    box-shadow: 0 22px 44px rgba(80, 12, 28, 0.18);
+    max-height: calc(100dvh - 120px);
+    overflow-y: auto;
+    padding: 10px 5% 16px !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 2px !important;
+    z-index: 150;
+  }
+  #mainnav.open {
+    display: flex !important;
+  }
+  #mainnav > a {
+    display: flex !important;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 12px !important;
+    border-bottom: 1px solid #f7e6ea !important;
+    font-size: 14px !important;
+    font-weight: 650 !important;
+    border-radius: 8px;
+  }
+  #mainnav > a:last-child {
+    border-bottom: 0 !important;
+  }
+  #mainnav .black-friday-nav {
+    margin: 4px 0;
+    border: 1px solid #f6b4c3 !important;
+  }
+  .mobile-only-nav-link {
+    display: flex !important;
+    background: #fff5f7;
+    color: #8c1230 !important;
+    margin-top: 6px;
+  }
+}
+
+/* Search suggestions dropdown */
+.smart-search {
+  position: relative;
+  overflow: visible !important;
+}
+.search-suggestions {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #f1cbd3;
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(130, 18, 42, 0.14);
+  z-index: 90;
+  overflow: hidden;
+}
+.search-suggestions a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #f7e6ea;
+  font-size: 13px;
+}
+.search-suggestions a:last-child {
+  border-bottom: 0;
+}
+.search-suggestions a:hover {
+  background: #fff5f7;
+}
+.search-suggestions img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  background: #fff8fa;
+  border-radius: 6px;
+}
+.search-suggestions strong {
+  display: block;
+  color: #211b1e;
+}
+.search-suggestions small {
+  color: #a81734;
+  font-weight: 700;
+}
+
+/* Single product & WooCommerce core overrides */
+.woocommerce .button,
+.woocommerce button.button.alt,
+.woocommerce a.button.alt,
+.woocommerce input.button.alt {
+  background: #bf203e !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  padding: 12px 22px !important;
+  font-weight: 650 !important;
+  border: 1px solid #bf203e !important;
+}
+.woocommerce .button:hover,
+.woocommerce button.button.alt:hover,
+.woocommerce a.button.alt:hover {
+  background: #96172f !important;
+  border-color: #96172f !important;
+}
+.woocommerce div.product p.price,
+.woocommerce div.product span.price {
+  color: #a81734 !important;
+  font-size: 24px !important;
+  font-weight: 800 !important;
+}
+.woocommerce span.onsale {
+  background: #ae1837 !important;
+  color: #fff !important;
+  border-radius: 999px !important;
+  padding: 4px 10px !important;
+  min-height: auto !important;
+  line-height: 1.4 !important;
+}
+.woocommerce-message,
+.woocommerce-info {
+  border-top-color: #bc1b39 !important;
+  background: #fff5f7 !important;
+  color: #461b25 !important;
+  border-radius: 12px;
+}
+.woocommerce-message::before,
+.woocommerce-info::before {
+  color: #bc1b39 !important;
+}
+.sdbo-single-specs {
+  margin: 18px 0;
+  padding: 16px 18px;
+  border-left: 4px solid #bc203d;
+  border-radius: 12px;
+  background: #fff5f7;
+}
+.sdbo-single-specs ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.85;
+}
+.sdbo-single-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+.sdbo-guest-notice {
+  background: #fff5f7;
+  border: 1px solid #f1beca;
+  color: #6d1a2b;
+  padding: 14px 18px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+/* Forms & tables on custom SDBO pages */
+.sdbo-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+.sdbo-form-grid .sdbo-full {
+  grid-column: 1 / -1;
+}
+.sdbo-form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 12px;
+}
+.sdbo-form-grid label,
+.sdbo-form-stack label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #341a23;
+}
+.sdbo-form-grid input:not([type="checkbox"]):not([type="radio"]),
+.sdbo-form-grid textarea,
+.sdbo-form-grid select,
+.sdbo-form-stack input:not([type="checkbox"]):not([type="radio"]),
+.sdbo-form-stack textarea,
+.sdbo-form-stack select {
+  padding: 10px 12px;
+  border: 1px solid #efc5d0;
+  border-radius: 10px;
+  background: #fff;
+}
+.sdbo-form-grid input[type="checkbox"],
+.sdbo-form-stack input[type="checkbox"],
+.sdbo-check-label input[type="checkbox"] {
+  width: 18px !important;
+  min-width: 18px !important;
+  max-width: 18px !important;
+  height: 18px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  flex: 0 0 18px !important;
+  accent-color: #bf203e;
+}
+.sdbo-check-label {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 10px !important;
+  width: fit-content !important;
+  font-weight: 500 !important;
+  cursor: pointer;
+}
+.sdbo-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.sdbo-table th,
+.sdbo-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #f2dfe4;
+  text-align: left;
+}
+.sdbo-table th {
+  background: #fff0f3;
+  color: #6d1a2b;
+  font-weight: 700;
+}
+
+/* Social bar icon sizing fix (override site.css global nav / nav > a padding on desktop & mobile) */
+.sdbo-promo .sdbo-socials {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  gap: 6px !important;
+}
+.sdbo-promo .sdbo-socials > .sdbo-social-link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 34px !important;
+  height: 34px !important;
+  min-width: 34px !important;
+  min-height: 34px !important;
+  flex: 0 0 34px !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+}
+.sdbo-promo .sdbo-social-link svg {
+  display: block !important;
+  width: 21px !important;
+  height: 21px !important;
+  min-width: 21px !important;
+  min-height: 21px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Assistant & Cart drawer active states */
+.cart-backdrop.is-open {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+.cart-drawer.is-open {
+  transform: translateX(0) !important;
+  visibility: visible !important;
+}
+.assistant-panel.is-open,
+.assistant-panel.open {
+  display: flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  transform: translateY(0) !important;
+  z-index: 1600 !important;
+}
+.assistant-product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 8px;
+}
+.assistant-product-chip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  background: #fff;
+  border: 1px solid #f1cbd3;
+  border-radius: 10px;
+  font-size: 12px;
+}
+.assistant-product-chip img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+.assistant-product-chip strong {
+  display: block;
+  color: #211b1e;
+}
+.assistant-product-chip span {
+  color: #a81734;
+  font-weight: 700;
+}
+
+/* Checkout & Cart shipping calculator dropdown / Select2 / Installation box polish */
+.woocommerce form .form-row input.input-text,
+.woocommerce form .form-row textarea,
+.woocommerce form .form-row select,
+.woocommerce-shipping-calculator select,
+.woocommerce-shipping-calculator input.input-text {
+  width: 100% !important;
+  min-height: 44px !important;
+  padding: 10px 12px !important;
+  border: 1px solid #efc5d0 !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  color: #211b1e !important;
+  font-size: 14px !important;
+}
+.select2-container--default .select2-selection--single {
+  height: 44px !important;
+  min-height: 44px !important;
+  border: 1px solid #efc5d0 !important;
+  border-radius: 10px !important;
+  background: #fff !important;
+  display: flex !important;
+  align-items: center !important;
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+  line-height: 42px !important;
+  padding-left: 12px !important;
+  padding-right: 32px !important;
+  color: #211b1e !important;
+}
+.select2-container--default .select2-selection--single .select2-selection__arrow {
+  height: 42px !important;
+  right: 8px !important;
+}
+.sdbo-install-box {
+  background: #fff5f7;
+  border: 1px solid #efc5d0;
+  border-radius: 14px;
+  padding: 16px 18px;
+  margin: 16px 0;
+}
+.sdbo-install-toggle {
+  font-size: 14px !important;
+  color: #281a20 !important;
+}
+.sdbo-install-price {
+  font-style: normal;
+  color: #a81734;
+  font-weight: 800;
+}
+.sdbo-install-note {
+  margin: 6px 0 0 28px !important;
+  font-size: 12px !important;
+  color: #6a5a60 !important;
+}
+#payment {
+  background: #fff9fa !important;
+  border: 1px solid #f1cbd3;
+  border-radius: 14px !important;
+}
+
+/* Cart table quantity input, coupon input & table header harmony */
+.woocommerce .quantity .qty,
+.woocommerce-cart table.cart .quantity input.qty {
+  width: 84px !important;
+  min-width: 84px !important;
+  height: 42px !important;
+  padding: 6px 10px !important;
+  margin: 0 !important;
+  text-align: center !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  color: #211b1e !important;
+  background: #fff !important;
+  border: 1px solid #efc5d0 !important;
+  border-radius: 10px !important;
+  box-sizing: border-box !important;
+}
+.woocommerce-cart table.cart td.actions .coupon {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.woocommerce-cart table.cart td.actions .coupon .input-text {
+  width: 195px !important;
+  min-width: 170px !important;
+  height: 44px !important;
+  padding: 8px 14px !important;
+  margin: 0 !important;
+  border: 1px solid #efc5d0 !important;
+  border-radius: 10px !important;
+  font-size: 14px !important;
+  box-sizing: border-box !important;
+}
+.woocommerce table.shop_table th,
+.woocommerce table.shop_table th.product-price {
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  color: #6d1a2b !important;
+  background: #fff0f3 !important;
+}
+.woocommerce table.shop_table td.product-price {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #a81734 !important;
+}
+
+/* Custom SDBO Market v2.7.2.1-style Admin Shell */
+.sdbo-custom-admin-shell {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  min-height: 75vh;
+}
+.sdbo-custom-admin-shell .sidebar {
+  padding: 26px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sdbo-custom-admin-shell .sidebar a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+}
+.sdbo-custom-admin-shell .admin-main {
+  padding: 28px 36px;
+  min-width: 0;
+}
+.sdbo-custom-admin-shell .row-product {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.sdbo-custom-admin-shell .row-product img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  background: #fff8fa;
+  border: 1px solid #f1dce1;
+  border-radius: 8px;
+  padding: 3px;
+}
+@media (max-width: 900px) {
+  .sdbo-custom-admin-shell {
+    grid-template-columns: 1fr;
+  }
+  .sdbo-custom-admin-shell .admin-main {
+    padding: 20px 16px;
+  }
+}
+
+/* Company logo, store showroom photo & settings media cards */
+.brand img.store-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #f1d8de;
+  padding: 3px;
+}
+.footer-store-photo {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin: 10px 0;
+  border: 1px solid #f1d8de;
+}
+.sdbo-media-upload-card {
+  background: #fff7f8;
+  border: 1px solid #f1cbd4;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sdbo-media-preview {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 6px;
+  flex-wrap: wrap;
+}
+
+/* Red & White SDBO Market Footer (fixes dark-on-dark .brand invisibility) */
+footer.sdbo-red-footer {
+  background: linear-gradient(135deg, #981830 0%, #6d1024 55%, #4a0a18 100%) !important;
+  color: #fff !important;
+  border-top: 4px solid #e12b4b !important;
+}
+footer.sdbo-red-footer .footer-brand,
+footer.sdbo-red-footer a.brand {
+  color: #ffffff !important;
+  font-size: 24px !important;
+  font-weight: 800 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+  letter-spacing: -0.02em;
+}
+footer.sdbo-red-footer .footer-brand:hover {
+  color: #ffe5ec !important;
+}
+footer.sdbo-red-footer .footer-brand-logo {
+  width: 44px !important;
+  height: 44px !important;
+  object-fit: contain;
+  border-radius: 10px !important;
+  background: #fff;
+  padding: 3px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+footer.sdbo-red-footer .footer-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 11px;
+  background: #fff;
+  color: #bc1b39;
+  font-weight: 900;
+  font-size: 20px;
+}
+footer.sdbo-red-footer h4 {
+  color: #ffffff !important;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+}
+footer.sdbo-red-footer p,
+footer.sdbo-red-footer a:not(.brand) {
+  color: #ffe3ea !important;
+}
+footer.sdbo-red-footer a:not(.brand):hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+footer.sdbo-red-footer .footer-bottom {
+  border-top-color: rgba(255, 255, 255, 0.18) !important;
+  color: #ffd0dc !important;
+}
+footer.sdbo-red-footer .footer-bottom span {
+  color: #ffd0dc !important;
+}
+footer.sdbo-red-footer .footer-maps-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  color: #ffffff !important;
+  margin-top: 6px;
+}
+.footer-map-wrap {
+  margin-top: 10px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  max-width: 320px;
+  background: #fff;
+}
+.footer-map-frame {
+  display: block;
+  width: 100%;
+  height: 175px;
+  border: 0;
+}
+
+/* ============================================================================
+   Single Product Page & Related Products Layout Fix (override site.css .summary & .products)
+   ============================================================================ */
+.woocommerce div.product {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 42px;
+  align-items: start;
+}
+.woocommerce div.product div.images,
+.woocommerce-page div.product div.images {
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  background: #fff8fa;
+  border: 1px solid #f1dce1;
+  border-radius: 18px;
+  padding: 20px;
+}
+.woocommerce div.product div.images img {
+  border-radius: 12px;
+  object-fit: contain;
+  max-height: 460px;
+  margin: 0 auto;
+}
+.woocommerce div.product div.summary,
+.woocommerce-page div.product div.summary {
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  text-align: left !important;
+}
+.woocommerce div.product .product_title {
+  font-size: clamp(26px, 2.8vw, 38px) !important;
+  line-height: 1.15 !important;
+  margin: 0 0 14px !important;
+  text-align: left !important;
+  color: #1f1a1d;
+}
+.woocommerce div.product p.price {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0 0 16px !important;
+  text-align: left !important;
+}
+.woocommerce div.product p.price del {
+  font-size: 16px !important;
+  color: #8b7b80 !important;
+  font-weight: 500 !important;
+  opacity: 0.85;
+}
+.woocommerce div.product p.price ins {
+  text-decoration: none !important;
+  color: #bc1b39 !important;
+}
+.woocommerce div.product form.cart {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 !important;
+  flex-wrap: wrap;
+}
+.woocommerce div.product form.cart div.quantity {
+  float: none !important;
+  margin: 0 !important;
+}
+.woocommerce div.product form.cart .quantity input.qty {
+  width: 74px !important;
+  height: 46px !important;
+  padding: 6px 10px !important;
+  border: 1px solid #efc5d0 !important;
+  border-radius: 10px !important;
+  text-align: center;
+  font-weight: 700;
+}
+.woocommerce div.product .woocommerce-tabs,
+.woocommerce div.product section.related.products,
+.woocommerce div.product section.upsells.products {
+  grid-column: 1 / -1;
+  width: 100%;
+  clear: both;
+}
+
+/* Modern Red & White Product Tabs (Description & Avis) */
+.woocommerce div.product .woocommerce-tabs {
+  margin-top: 12px !important;
+}
+.woocommerce div.product .woocommerce-tabs ul.tabs {
+  display: flex !important;
+  gap: 10px !important;
+  padding: 0 0 14px 0 !important;
+  margin: 0 0 16px 0 !important;
+  border-bottom: 1px solid #f2dfe4 !important;
+  overflow: visible !important;
+  list-style: none !important;
+}
+.woocommerce div.product .woocommerce-tabs ul.tabs::before {
+  display: none !important;
+  content: none !important;
+}
+.woocommerce div.product .woocommerce-tabs ul.tabs li {
+  border: 1px solid #efc5cf !important;
+  background: #fff5f7 !important;
+  border-radius: 999px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+.woocommerce div.product .woocommerce-tabs ul.tabs li::before,
+.woocommerce div.product .woocommerce-tabs ul.tabs li::after {
+  display: none !important;
+  content: none !important;
+}
+.woocommerce div.product .woocommerce-tabs ul.tabs li a {
+  display: inline-block !important;
+  padding: 10px 22px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  color: #8c1230 !important;
+  text-decoration: none !important;
+}
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active {
+  background: #bf203e !important;
+  border-color: #bf203e !important;
+}
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active a {
+  color: #ffffff !important;
+}
+.woocommerce div.product .woocommerce-tabs .panel,
+.woocommerce div.product .woocommerce-tabs .woocommerce-Tabs-panel {
+  padding: 28px 32px !important;
+  margin: 0 !important;
+  background: #ffffff !important;
+  border: 1px solid #f1dce1 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 10px 30px rgba(165, 20, 48, 0.05) !important;
+}
+.woocommerce div.product .woocommerce-tabs .woocommerce-Tabs-panel h2 {
+  font-size: 22px !important;
+  font-weight: 750 !important;
+  color: #211b1e !important;
+  margin: 0 0 14px 0 !important;
+}
+.woocommerce div.product .woocommerce-tabs .woocommerce-Tabs-panel p {
+  font-size: 14.5px !important;
+  line-height: 1.75 !important;
+  color: #4b4145 !important;
+  margin: 0 0 12px 0 !important;
+}
+.woocommerce #reviews #comments ol.commentlist {
+  padding: 0 !important;
+  margin: 0 0 22px 0 !important;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.woocommerce #reviews #comments ol.commentlist li {
+  background: #fff9fa !important;
+  border: 1px solid #f2dfe4 !important;
+  border-radius: 14px !important;
+  padding: 16px 18px !important;
+  margin: 0 !important;
+}
+.woocommerce #reviews #comments ol.commentlist li .comment-text {
+  border: 0 !important;
+  padding: 0 0 0 12px !important;
+  margin-left: 46px !important;
+}
+.woocommerce #reviews #comments .woocommerce-noreviews {
+  background: #fff5f7;
+  border: 1px dashed #efc5cf;
+  border-radius: 12px;
+  padding: 14px 16px !important;
+  color: #7c3847 !important;
+  font-size: 13.5px !important;
+  margin-bottom: 18px !important;
+}
+.woocommerce #review_form #respond {
+  background: #fff9fa;
+  border: 1px solid #f2dfe4;
+  border-radius: 14px;
+  padding: 22px 24px !important;
+  margin-top: 8px;
+}
+.woocommerce #review_form #respond .comment-reply-title {
+  display: block;
+  font-size: 16px !important;
+  font-weight: 750 !important;
+  color: #8c1230 !important;
+  margin: 0 0 14px 0 !important;
+}
+.woocommerce #review_form #respond .comment-form-rating {
+  margin-bottom: 16px !important;
+}
+.woocommerce #review_form #respond label {
+  display: block;
+  font-size: 13px !important;
+  font-weight: 700 !important;
+  color: #341a23 !important;
+  margin-bottom: 6px !important;
+}
+.woocommerce p.stars a {
+  color: #c91f3d !important;
+  font-size: 22px !important;
+  margin-right: 4px;
+}
+.woocommerce #review_form #respond textarea,
+.woocommerce #review_form #respond input[type="text"],
+.woocommerce #review_form #respond input[type="email"] {
+  width: 100% !important;
+  padding: 12px 14px !important;
+  border: 1px solid #efc5d0 !important;
+  border-radius: 12px !important;
+  background: #ffffff !important;
+  font-size: 14px !important;
+  color: #211b1e !important;
+  box-sizing: border-box !important;
+}
+.woocommerce #review_form #respond textarea {
+  min-height: 110px !important;
+}
+.woocommerce #review_form #respond .form-submit {
+  margin: 16px 0 0 0 !important;
+}
+.woocommerce #review_form #respond .form-submit input#submit {
+  width: auto !important;
+  background: #bf203e !important;
+  border: 1px solid #bf203e !important;
+  color: #ffffff !important;
+  border-radius: 999px !important;
+  padding: 12px 28px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  transition: background 0.15s ease;
+}
+.woocommerce #review_form #respond .form-submit input#submit:hover {
+  background: #96172f !important;
+  border-color: #96172f !important;
+}
+@media (max-width: 640px) {
+  .woocommerce div.product .woocommerce-tabs .woocommerce-Tabs-panel {
+    padding: 18px 16px !important;
+  }
+  .woocommerce #review_form #respond {
+    padding: 16px !important;
+  }
+}
+/* Prevent site.css .products grid from turning <section class="related products"> itself into a 4-col grid */
+section.related.products,
+section.upsells.products,
+.woocommerce section.related.products,
+.woocommerce section.upsells.products {
+  display: block !important;
+  margin-top: 36px !important;
+  padding-top: 28px;
+  border-top: 1px solid #f2dfe4;
+}
+section.related.products > h2,
+section.upsells.products > h2 {
+  font-size: 26px !important;
+  margin: 0 0 22px !important;
+  color: #211b1e;
+}
+.woocommerce section.related.products ul.products,
+.woocommerce section.upsells.products ul.products {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 18px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+.woocommerce section.related.products ul.products::before,
+.woocommerce section.related.products ul.products::after {
+  display: none !important;
+  content: none !important;
+}
+.woocommerce section.related.products ul.products li.product,
+.woocommerce section.upsells.products ul.products li.product {
+  float: none !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 16px !important;
+  background: #fff !important;
+  border: 1px solid #f1dce1 !important;
+  border-radius: 16px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between;
+  gap: 10px;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.woocommerce section.related.products ul.products li.product:hover {
+  border-color: #d97a91 !important;
+  box-shadow: 0 14px 32px rgba(165, 20, 48, 0.09);
+}
+.woocommerce section.related.products ul.products li.product img {
+  width: 100% !important;
+  height: 185px !important;
+  object-fit: contain !important;
+  background: #fff8fa;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 0 0 10px !important;
+}
+.woocommerce section.related.products ul.products li.product .woocommerce-loop-product__title {
+  font-size: 14px !important;
+  line-height: 1.35 !important;
+  color: #211b1e !important;
+  margin: 0 0 6px !important;
+  padding: 0 !important;
+}
+.woocommerce section.related.products ul.products li.product .price {
+  color: #a81734 !important;
+  font-weight: 800 !important;
+  font-size: 16px !important;
+  margin: 0 0 8px !important;
+}
+.woocommerce section.related.products ul.products li.product .price del {
+  font-size: 13px;
+  color: #8b7b80;
+  font-weight: 500;
+  margin-right: 6px;
+}
+.woocommerce section.related.products ul.products li.product .price ins {
+  text-decoration: none;
+}
+.woocommerce section.related.products ul.products li.product .button {
+  width: 100% !important;
+  text-align: center !important;
+  padding: 10px 14px !important;
+  font-size: 13px !important;
+  margin-top: auto !important;
+}
+@media (max-width: 980px) {
+  .woocommerce div.product {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .woocommerce section.related.products ul.products,
+  .woocommerce section.upsells.products ul.products {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+@media (max-width: 520px) {
+  .woocommerce section.related.products ul.products,
+  .woocommerce section.upsells.products ul.products {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+
+/* ============================================================================
+   v3.0 — Guest-First WhatsApp Checkout, Vente Flash, & Clean 3-Tile Layout
+   ============================================================================ */
+.service-tiles.service-tiles-3 {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+}
+@media (max-width: 760px) {
+  .service-tiles.service-tiles-3 {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Vente Flash nav pill, product badges & live countdown */
+#mainnav .flash-sale-nav {
+  background: #b91c1c !important;
+  color: #ffffff !important;
+  border-radius: 999px;
+  padding: 6px 14px !important;
+  font-weight: 800;
+}
+.sdbo-flash-section {
+  background: linear-gradient(180deg, #fff5f6 0%, #ffffff 100%);
+  border: 1px solid #f5cfd6;
+  border-radius: 20px;
+  padding: 26px 24px !important;
+  margin: 24px 0 !important;
+}
+.flash-product-tag {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 3;
+  background: #b91c1c;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 5px 9px;
+  border-radius: 8px;
+  letter-spacing: 0.04em;
+}
+.sdbo-card-flash-timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #fff0f2;
+  border: 1px solid #f4c2cb;
+  color: #9b112c;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  margin: 4px 0 8px;
+}
+.sdbo-single-flash-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #fff0f2;
+  border: 1px solid #efb8c3;
+  border-left: 4px solid #b91c1c;
+  border-radius: 12px;
+  padding: 12px 16px;
+  margin: 12px 0 16px;
+}
+.sdbo-flash-pill {
+  background: #b91c1c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.sdbo-flash-timer-wrap {
+  color: #7e1930;
+  font-size: 13.5px;
+}
+.sdbo-single-bf-bar {
+  margin: 10px 0 14px;
+}
+.sdbo-single-bf-bar .bf-product-tag {
+  position: static;
+  display: inline-block;
+}
+
+/* Cart Drawer Variant Label */
+.sdbo-drawer-variant {
+  display: block;
+  font-size: 11.5px;
+  color: #6b5359;
+  margin-top: 2px;
+}
+
+/* Single "Commander" Guest Checkout & WhatsApp Confirmation */
+.sdbo-wa-checkout {
+  max-width: 1120px;
+  margin: 12px auto 36px;
+}
+.sdbo-ck-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+  gap: 24px;
+  align-items: start;
+  margin-top: 18px;
+}
+.sdbo-ck-form-panel,
+.sdbo-ck-summary-panel {
+  padding: 26px !important;
+  border-radius: 18px !important;
+  border: 1px solid #f1dce1 !important;
+  background: #ffffff !important;
+}
+.sdbo-delivery-fieldset {
+  border: 1px solid #f1dce1;
+  border-radius: 12px;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 4px 0;
+}
+.sdbo-delivery-fieldset legend {
+  font-size: 12px;
+  font-weight: 800;
+  color: #7e1930;
+  padding: 0 6px;
+}
+.sdbo-radio-card {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  gap: 10px !important;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #f2dfe4;
+  background: #fffbfc;
+  cursor: pointer;
+}
+.sdbo-radio-card input[type="radio"] {
+  width: 18px !important;
+  height: 18px !important;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.sdbo-radio-card span {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sdbo-radio-card small {
+  color: #6b5359;
+  font-size: 12px;
+}
+.sdbo-ck-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.sdbo-ck-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #f2e4e8;
+}
+.sdbo-ck-item img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #fff9fa;
+  border: 1px solid #f1dce1;
+  flex-shrink: 0;
+}
+.sdbo-ck-item-info {
+  flex: 1;
+  min-width: 0;
+}
+.sdbo-ck-item-info strong {
+  display: block;
+  font-size: 13.5px;
+  line-height: 1.3;
+}
+.sdbo-ck-ref {
+  display: block;
+  font-size: 11.5px;
+  color: #7a5f66;
+  margin-top: 2px;
+}
+.sdbo-ck-item-meta {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  margin-top: 4px;
+}
+.sdbo-ck-item-total {
+  font-weight: 800;
+  color: #9b112c;
+  white-space: nowrap;
+  font-size: 14px;
+}
+.sdbo-ck-totals {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: #fff7f9;
+  border: 1px solid #f2d5dd;
+}
+.sdbo-ck-totals > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 13.5px;
+}
+.sdbo-ck-grand {
+  border-top: 1px solid #ecc7d0;
+  padding-top: 10px;
+  margin-top: 4px;
+  font-size: 17px !important;
+  color: #9b112c;
+}
+.sdbo-ck-cod-hint {
+  font-size: 12.5px;
+  color: #6b5359;
+  margin: 14px 0;
+}
+.sdbo-commander-btn {
+  width: 100%;
+  justify-content: center;
+  padding: 15px 24px !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+}
+.sdbo-ck-alert.is-price-change {
+  background: #fffbeb !important;
+  border: 1px solid #f59e0b !important;
+  color: #92400e !important;
+}
+
+/* Confirmation & WhatsApp Handoff Card */
+.sdbo-order-confirm {
+  max-width: 760px;
+  margin: 24px auto 40px;
+  padding: 32px !important;
+  border-radius: 20px !important;
+  border: 1px solid #f1dce1 !important;
+}
+.sdbo-confirm-lead {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 10px 0 18px;
+}
+.sdbo-confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 16px 0 10px;
+}
+.sdbo-confirm-hint {
+  font-size: 13px;
+  color: #6b5359;
+  margin: 6px 0 22px;
+}
+.sdbo-confirm-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13.5px;
+}
+
+/* Admin Status Badges & Promotion Switches */
+.sdbo-status-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+}
+.sdbo-status-active  { background: #dcfce7; color: #166534; }
+.sdbo-status-draft   { background: #fef3c7; color: #92400e; }
+.sdbo-status-expired { background: #f3f4f6; color: #4b5563; }
+.sdbo-status-cancelled { background: #fee2e2; color: #991b1b; }
+.sdbo-channel-wa {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 11px;
+  font-weight: 700;
+  margin-left: 6px;
+}
+
+.sdbo-promo-pill {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 800;
+  border: 1px solid transparent;
+}
+.sdbo-promo-pill.is-active    { background: #dcfce7; color: #166534; border-color: #bbf7d0; }
+.sdbo-promo-pill.is-draft     { background: #fef3c7; color: #92400e; border-color: #fde68a; }
+.sdbo-promo-pill.is-expired   { background: #f3f4f6; color: #4b5563; border-color: #e5e7eb; }
+.sdbo-promo-pill.is-cancelled { background: #fee2e2; color: #991b1b; border-color: #fecaca; }
+.sdbo-ck-item-meta { flex-wrap: wrap; gap: 4px 12px; }
+.sdbo-ck-item-meta > span { white-space: nowrap; display: inline-flex; align-items: baseline; gap: 4px; }
+
+@media (max-width: 860px) {
+  .sdbo-ck-grid {
+    grid-template-columns: 1fr;
+  }
+  .sdbo-order-confirm {
+    padding: 20px !important;
+  }
+}

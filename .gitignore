@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+*.tar.gz
+*.zip
+*.sql
+*.sql.gz
+.DS_Store
+Thumbs.db

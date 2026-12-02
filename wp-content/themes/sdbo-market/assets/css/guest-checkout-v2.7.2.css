@@ -1,0 +1,20 @@
+
+/* v2.7.2: retail guest checkout — same red / white theme as the storefront. */
+.guest-checkout-info {
+  display:flex; flex-direction:column; gap:5px;
+  padding:17px 21px; margin:16px 0 20px;
+  border:1px solid #f1beca; border-left:4px solid #bb173c;
+  border-radius:12px; background:#fff4f6; color:#23161b;
+  font-size:14px;
+}
+.guest-checkout-info strong {font-size:16px;}
+.guest-checkout-info a {color:#af1538; font-weight:650; text-decoration:underline; width:fit-content; margin-top:4px;}
+.guest-confirmation {max-width:1100px; margin:auto;}
+.guest-confirmation-heading {padding:22px 0 10px;}
+.guest-confirmation-heading h1 {font-size:clamp(28px,3.3vw,46px); margin:14px 0;}
+.guest-confirmation-actions {display:flex; flex-wrap:wrap; gap:12px; margin:24px 0 12px;}
+.guest-confirmation-warning {background:#fff7f8; border-left:3px solid #bb173c; padding:14px 18px; border-radius:8px;}
+@media print {
+  .site-header, .announcement, .topbar-daiko, nav, footer, .no-print, .guest-confirmation-warning {display:none!important;}
+  .guest-confirmation .panel {box-shadow:none;}
+}

@@ -1,0 +1,111 @@
+/* SDBO MARKET 2.7.0 - RED & WHITE (loaded after all legacy styles) */
+:root{
+ --brown:#c91f3d; --brown-dark:#981830; --ink:#19171a; --muted:#605b61;
+ --soft:#fff5f6; --line:#f1cbd3; --white:#fff;
+ --sky:#c91f3d;--sky-dark:#981830;--sky-pale:#fff1f3;--danger:#b91c1c;
+ --sky26:#c91f3d;--sky26-strong:#aa1733;--sky26-dark:#76172b;
+ --sky26-light:#fff2f4;--sky26-line:#f3d1d9;--sky26-ink:#19171a;--sky26-muted:#5f5760;--sky26-danger:#b91c1c;
+ --v2-forest:#9f1830;--v2-accent:#d92747;--v2-border:#f1d0d7;--v2-cream:#fff6f7;
+ color-scheme:light;
+}
+html { accent-color:#b91c38; }
+body,body.shop-page,body.admin-page,body.setup-page {background:#fff;color:#19171a}
+body.shop-page a:not(.btn),body.admin-page a:not(.btn){text-decoration-color:#e7a2af}
+body.shop-page a:not(.btn):hover,body.admin-page a:not(.btn):hover{color:#9b1730}
+.shop-page :focus-visible,.admin-page :focus-visible,.setup-page :focus-visible{outline:3px solid #c91f3d;outline-offset:3px}
+::selection{background:#f5b6c3;color:#2a1016}
+.site-header{background:#fff;border-bottom:1px solid #f1d8de}
+.brand{color:#1c181c!important}
+.brand-mark,.shop-page .brand-mark,.setup-page .brand-mark{background:linear-gradient(135deg,#e12b4b,#a51632)!important;color:#fff!important;box-shadow:0 6px 18px #a516321a}
+.search,.setup-search{background:#f9f5f6!important;border-color:#ead9dd!important}
+.search:focus-within{border-color:#bf2040!important;box-shadow:0 0 0 3px #c91f3d18!important}
+.search button,.header-actions a,.header-actions button{color:#871b33!important}
+.cart-link b{background:#bd1b3c!important;color:#fff}
+#mainnav{border-color:#f3e5e8}
+#mainnav>a{color:#a21937!important}
+#mainnav>a:hover{color:#78162b!important}
+#mainnav .black-friday-nav{background:#fff0f3!important;border-color:#f6b4c3!important;color:#b51f3e!important}
+#mainnav .black-friday-nav:hover{background:#ffe1e8!important;color:#86192f!important}
+.sdbo-promo{background:#bc1b39!important;color:#fff!important}
+.sdbo-socials .sdbo-social-link{color:#fff!important}
+.sdbo-socials .sdbo-social-link:hover,.sdbo-socials .sdbo-social-link:focus-visible{background:#ffffff29!important}
+.sdbo-socials .sdbo-social-link::after{background:#461b25!important}
+.btn,.catalog-import-primary,.catalog-action-buttons .catalog-excel-export{background:#bf203e!important;border-color:#bf203e!important;color:#fff!important}
+.btn:hover,.catalog-import-primary:hover,.catalog-action-buttons .catalog-excel-export:hover{background:#96172f!important;border-color:#96172f!important;color:#fff!important}
+.btn.outline{background:#fff!important;border-color:#e8bac5!important;color:#a61936!important}
+.btn.outline:hover{background:#fff1f4!important;color:#80182e!important}
+.btn.danger,.admin-page .btn.danger{background:#a51420!important;border-color:#a51420!important;color:#fff!important}
+.btn.danger:hover{background:#7d1018!important;border-color:#7d1018!important}
+a,.text-button,.eyebrow,.catalog-kicker{color:#ad1f3a}
+.hero{background:linear-gradient(115deg,#fff9fa,#fff0f3 63%,#fde5ea)!important;border-color:#f5d0d9!important}
+.hero h1,.black-friday-landing h1{color:#211b1e}
+.hero h1 em,.setup-copy h1 em{color:#b91c38!important}
+.hero-label,.setup-pill{color:#9d1730!important;border-color:#f1ccd5!important;background:#fff!important}
+.spotlight,.product-card,.category-card,.service-tiles a,.panel,.filters{background:#fff!important;border-color:#f1dce1!important}
+.shop-page .product-card:hover{box-shadow:0 18px 44px #a5142014}
+.product-photo,.spotlight-image,.compare-photo{background:#fff8fa!important}
+.product-price,.spotlight-body b,.product-body h3 a,.category-card .category-arrow{color:#a81734!important}
+.product-photo .badge,.hero .badge{background:#ae1837!important;color:#fff}
+.shop-page .brand-row a,.compare-choice{color:#a81734!important;background:#fff1f4!important;border-color:#efc5cf!important}
+.compare-choice.selected,.compare-choice:hover{background:#b51a38!important;border-color:#b51a38!important;color:#fff!important}
+.shop-page .service-tiles a,.wholesale-benefits>div,.delivery-options{background:#fff7f8!important;border-color:#f2d5dd!important}
+.smart-promo{background:linear-gradient(125deg,#721426,#d02b49)!important;color:#fff!important}
+.about-brand,.store-showroom{background:linear-gradient(135deg,#fff9fa,#ffedf1)!important;border-color:#f3d0d8!important}
+.store-showroom h2,.setup-feature-grid h2{color:#292023}
+.market-banner{background:#fff0f3!important;box-shadow:0 9px 36px #a3193613}
+.market-slide-shade{background:linear-gradient(90deg,rgba(34,10,17,.84),rgba(88,15,33,.55),rgba(49,9,18,.02))!important}
+.market-slide-eyebrow{color:#ffe2e9!important}
+.market-slide-copy .btn{background:#d12747!important;color:#fff!important;border-color:#d12747!important}
+.market-slide-copy .btn:hover{background:#991933!important}
+.market-banner-controls{background:#481929a0!important}
+.black-friday-landing{background:radial-gradient(ellipse at 85% 70%,#e14456,#871226 40%,#24060d 80%)!important}
+.admin-page .page-shell,.admin-main{background:#fff9fa!important}
+.sidebar{background:#591626!important;color:#fff}
+.sidebar-title{color:#f5b6c6!important}
+.sidebar a{color:#ffe8ee!important}
+.sidebar a.active,.sidebar a:hover{background:#bb2442!important;color:#fff!important}
+.admin-main th{background:#fff0f3!important;color:#6d1a2b!important}
+.admin-main td{color:#282125!important}
+.admin-main table{background:#fff}
+.admin-main .notice{background:#fff2f5!important;border-color:#f1beca!important;color:#7f1c34!important}
+.admin-main .delete-product,.admin-page .delete-product{color:#b01420!important}
+.catalog-transfer-panel,.catalog-import-dropdown[open] > summary{background:#fff7f8!important;border-color:#e9b8c4!important;color:#8c1c34!important}
+.catalog-transfer-symbol{background:#bc203d!important;color:#fff!important}
+.catalog-import-footer a{color:#a91936!important}
+.compare-bar{background:#511528!important;border-color:#97233e!important;box-shadow:0 18px 45px #5b0d2340!important}
+.compare-bar .btn{background:#fff0f3!important;border-color:#f0cbd3!important;color:#7c182d!important}
+.compare-bar .btn:hover{background:#fff!important;color:#681525!important}
+.compare-matrix th,.compare-matrix td{border-color:#f2dfe4!important}
+.compare-matrix tbody th,.product-quick-specs,.gallery-thumbnails button{background:#fff5f7!important}
+.compare-matrix thead th span,.compare-matrix .product-price{color:#ad1937!important}
+.product-quick-specs{border-left-color:#bc203d!important}
+.gallery-thumbnails button:hover,.gallery-thumbnails button:focus-visible{border-color:#c91f3d!important}
+.assistant-launcher{background:#8e1b32!important;border-color:#ad2540!important;color:#fff!important;box-shadow:0 14px 35px #57102138!important}
+.assistant-launcher:hover{background:#b11d39!important}
+.assistant-sparkle{color:#ffd2dc!important}
+.assistant-panel{border-color:#f0cdd6!important;box-shadow:0 22px 65px #69152835!important}
+.assistant-head{background:linear-gradient(120deg,#68162a,#bd2341)!important}
+.assistant-head small{color:#ffe5ec!important}
+.assistant-avatar{background:#f5b8c6!important;color:#591324!important}
+.assistant-messages{background:#fff9fa!important}
+.assistant-bubble{background:#fff0f3!important;color:#542832!important}
+.assistant-bubble.user{background:#b72240!important;color:#fff!important}
+.assistant-examples button{background:#fff5f7!important;border-color:#f0cbd4!important;color:#812039!important}
+.assistant-composer input{border-color:#efc5d0!important}
+.assistant-composer button{background:#b51c39!important;color:#fff!important}
+.setup-page .announcement{background:#bb1d3a!important;color:#fff!important}
+.setup-page .site-header{border-color:#f3dfe4!important}
+.setup-header-tag,.setup-nav-current{color:#ad1937!important}
+.setup-header-tag{background:#fff6f8!important;border-color:#f1d2db!important}
+.setup-hero-v26{background:linear-gradient(115deg,#fffafa,#fff0f3 64%,#fbdce5)!important;border-color:#f3cbd5!important}
+.setup-safe-note{border-color:#f3c4cf!important;border-left-color:#b91c38!important;color:#582a34!important}
+.setup-highlights span{color:#7d1c31!important;border-color:#f1d4db!important}
+.setup-form-wrap{border-color:#f1cbd4!important;box-shadow:0 24px 50px #62122416!important}
+.setup-icon,.setup-feature-icon{background:#fff0f3!important;color:#ad1836!important}
+.setup-form-v26 input:focus{outline-color:#d73b56!important;border-color:#c91f3d!important}
+.setup-submit{background:#b91c38!important;border-color:#b91c38!important}
+.setup-footer{background:#fff8f9!important;border-color:#f2d6de!important}
+input:focus-visible,textarea:focus-visible,select:focus-visible{border-color:#bb213d!important}
+/* Keep actionable link/button contrast; secondary form controls remain white. */
+@media(max-width:700px){.sdbo-promo{padding:7px 4%}.admin-main{min-width:0}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}

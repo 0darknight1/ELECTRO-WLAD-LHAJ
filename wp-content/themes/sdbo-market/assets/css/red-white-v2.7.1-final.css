@@ -1,0 +1,33 @@
+/* SDBO Market v2.7.1 — unified red / white, account icon, COD checkout */
+:root { --brand:#bf173b;--brand-dark:#8c1230;--brand-soft:#fff0f3;--brand-line:#efc7d1; --v2-forest:#8c1230;--v2-accent:#bf173b; }
+.account-link{display:inline-flex!important;align-items:center;gap:9px;color:#8c1230!important;font-weight:700;white-space:nowrap}
+.account-icon{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;color:#a71839!important}
+.account-icon svg{display:block;stroke:currentColor}
+.header-actions .account-link:hover,.header-actions .account-link:focus-visible{color:#d2264c!important}
+.search button{background:#af1938!important;color:#fff!important;border:0!important;min-height:42px}
+.search button:hover{background:#84132d!important;color:#fff!important}
+.feature-strip b,.category-symbol,.setup-feature-icon,.setup-icon{background:#fff0f3!important;color:#b31c3d!important;border-color:#f1c9d3!important}
+.shop-page .category-card,.shop-page .category-card:nth-child(n){background:#fff!important;border-color:#f0cbd3!important;color:#20191d!important}
+.shop-page .category-card small,.shop-page .category-card:nth-child(n) small{color:#6d5b61!important}
+.shop-page .category-card:hover{border-color:#cd4c67!important;box-shadow:0 14px 30px rgba(151,21,49,.1)!important}
+.shop-page .category-card .category-symbol{background:#fff0f3!important;color:#a7193b!important}
+.shop-page .hero h1 em,.shop-page .warranty-promo h2 em,.shop-page .warranty-banner em,.shop-page .warranty-callout em,.shop-page .guarantee-banner em,.shop-page .guarantee-section em,.shop-page .about-brand em{color:#b21d3c!important}
+.shop-page .warranty-promo,.shop-page .warranty-banner,.shop-page .warranty-callout,.shop-page .guarantee-banner,.shop-page .guarantee-section{background:#fff5f7!important;border-color:#f0ced6!important}
+.compare-bar{background:#5c1830!important;color:#fff!important}
+.assistant-launcher{background:#93192f!important;color:#fff!important}
+.assistant-head{background:linear-gradient(125deg,#65162b,#b92445)!important;color:#fff!important}
+.sdbo-promo{background:#c91f3d!important}
+/* Only one fixed payment option; no selector ambiguity */
+.payment-cod-only{padding:18px;border:1px solid #efc5d0;border-radius:14px;background:#fff8fa;margin:18px 0}
+.payment-cod-only legend{font-size:14px;font-weight:800;color:#341a23;padding:0 9px}
+.cod-payment-card{display:flex;align-items:center;gap:14px;padding:18px;border:1px solid #e6a5b4;border-radius:13px;background:#fff;box-shadow:0 7px 24px rgba(167,26,61,.06)}
+.cod-payment-card>svg{flex:0 0 auto;color:#a7183b}
+.cod-payment-card>div{flex:1;min-width:0}
+.cod-payment-card strong{font-size:15px;color:#281a20}
+.cod-payment-card p{margin:5px 0 0;color:#655a60;font-size:12px;line-height:1.6}
+.cod-selected{background:#ad1b3a;color:#fff;border-radius:50%;width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;font-weight:800}
+.cod-payment-note{font-size:12px;color:#746268;margin:11px 0 0}
+.cod-admin-settings{border-radius:12px;border:1px solid #efc6d0;background:#fff5f7;padding:16px 18px}
+.cod-admin-settings strong{color:#9a1735}
+.cod-admin-settings p{margin:5px 0 0;color:#554148}
+@media(max-width:680px){.account-link{gap:5px;font-size:12px}.cod-payment-card{padding:13px;gap:10px}}

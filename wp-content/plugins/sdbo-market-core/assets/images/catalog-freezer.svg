@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400">
+  <rect width="560" height="400" fill="#f7f4ef"/>
+  <ellipse cx="280" cy="351" rx="179" ry="12" fill="#e8dfd4"/>
+  <rect x="112" y="126" width="336" height="214" rx="13" fill="#fafafa" stroke="#342c26" stroke-width="5"/>
+  <rect x="105" y="105" width="350" height="53" rx="11" fill="#e8dfd4" stroke="#342c26" stroke-width="5"/>
+  <path d="M154 161v163m254-163v163" stroke="#d3c7ba" stroke-width="4"/>
+  <rect x="346" y="132" width="65" height="11" rx="4" fill="#78695c"/>
+  <path d="M144 336v10m275-10v10" stroke="#342c26" stroke-width="7" stroke-linecap="round"/>
+  <text x="280" y="389" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#78695c">Illustration de catégorie · visuel non contractuel</text>
+</svg>

@@ -1,0 +1,14 @@
+/* Black Friday price display — matches SDBO Market red and white + red sale accents */
+.black-friday-admin-price { margin: 12px 0 20px; padding: 16px 18px; border-radius: 12px; border: 1px solid #f8c9d3; background: #fff4f5; }
+.black-friday-admin-price[hidden] { display: none !important; }
+.black-friday-admin-price label { margin: 0 0 7px; color: #1f1b1d; font-weight: 700; }
+.black-friday-admin-price input { display: block; width: min(100%, 360px); margin-bottom: 8px; }
+.black-friday-admin-price small { display: block; line-height: 1.5; color: #68484e; }
+.bf-price-stack { display: flex; flex-direction: column; gap: 4px; margin: 10px 0; align-items: flex-start; }
+.bf-old-price { color: #c62828 !important; font-weight: 600; font-size: 0.88rem; }
+.bf-old-price del { text-decoration: line-through; text-decoration-thickness: 2px; text-decoration-color: #d32f2f; }
+.bf-new-price { display: block; color: #b91c38 !important; font-weight: 800; }
+.bf-detail-price .bf-new-price { font-size: clamp(1.45rem,3vw,2.1rem); }
+.bf-sale-label { background: #b91c1c; border-radius: 5px; padding: 5px 9px; color: #fff; font-size: .75rem; font-weight: 800; }
+.bf-compare-prices { display: flex; flex-direction: column; gap: 3px; align-items: flex-start; }
+.bf-product-tag { background: #b91c1c !important; color: #fff !important; }

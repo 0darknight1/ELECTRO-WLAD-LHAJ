@@ -1,0 +1,87 @@
+name: sdbo-woocommerce-vps
+
+services:
+  woo-db:
+    image: mariadb:10.11
+    restart: unless-stopped
+    command:
+      - --innodb-buffer-pool-size=64M
+      - --performance-schema=OFF
+      - --max-connections=40
+      - --table-open-cache=128
+    environment:
+      MARIADB_DATABASE: sdbo_woo
+      MARIADB_USER: sdbo_woo
+      MARIADB_PASSWORD: ${WOO_DB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${WOO_DB_ROOT_PASSWORD}
+    volumes:
+      - woo_db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "healthcheck.sh --connect --innodb_initialized || mariadb-admin ping -h 127.0.0.1 -u sdbo_woo -p$$MARIADB_PASSWORD --silent"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 20s
+    networks:
+      - sdbo_woo_net
+
+  woo-wordpress:
+    image: wordpress:php8.3-apache
+    restart: unless-stopped
+    depends_on:
+      woo-db:
+        condition: service_healthy
+    ports:
+      - "${WP_PORT:-8093}:80"
+    environment:
+      WORDPRESS_DB_HOST: woo-db:3306
+      WORDPRESS_DB_NAME: sdbo_woo
+      WORDPRESS_DB_USER: sdbo_woo
+      WORDPRESS_DB_PASSWORD: ${WOO_DB_PASSWORD}
+      WORDPRESS_CONFIG_EXTRA: |
+        define('FS_METHOD', 'direct');
+        define('WP_MEMORY_LIMIT', '192M');
+    volumes:
+      - woo_wp_data:/var/www/html
+      - ./php-uploads.ini:/usr/local/etc/php/conf.d/uploads.ini:ro
+      - ./apache-mpm.conf:/etc/apache2/mods-enabled/mpm_prefork.conf:ro
+      - ./wp-content/themes/sdbo-market:/var/www/html/wp-content/themes/sdbo-market
+      - ./wp-content/plugins/sdbo-market-core:/var/www/html/wp-content/plugins/sdbo-market-core
+    networks:
+      - sdbo_woo_net
+
+  woo-setup:
+    image: wordpress:cli-php8.3
+    user: "33:33"
+    restart: "no"
+    depends_on:
+      woo-db:
+        condition: service_healthy
+      woo-wordpress:
+        condition: service_started
+    environment:
+      WORDPRESS_DB_HOST: woo-db:3306
+      WORDPRESS_DB_NAME: sdbo_woo
+      WORDPRESS_DB_USER: sdbo_woo
+      WORDPRESS_DB_PASSWORD: ${WOO_DB_PASSWORD}
+      WP_URL: ${WP_URL:-http://localhost:8093}
+      WP_TITLE: ${WP_TITLE:-ELECTRO WLAD LHAJ}
+      WP_ADMIN_USER: ${WP_ADMIN_USER}
+      WP_ADMIN_EMAIL: ${WP_ADMIN_EMAIL}
+      WP_ADMIN_PASSWORD: ${WP_ADMIN_PASSWORD}
+    volumes:
+      - woo_wp_data:/var/www/html
+      - ./wp-content/themes/sdbo-market:/var/www/html/wp-content/themes/sdbo-market
+      - ./wp-content/plugins/sdbo-market-core:/var/www/html/wp-content/plugins/sdbo-market-core
+      - ./wp-setup/setup.sh:/setup.sh:ro
+    entrypoint: ["/bin/sh", "-c", "tr -d '\\r' < /setup.sh > /tmp/setup.sh && sh /tmp/setup.sh"]
+    networks:
+      - sdbo_woo_net
+
+networks:
+  sdbo_woo_net:
+    driver: bridge
+
+volumes:
+  woo_db_data:
+  woo_wp_data:

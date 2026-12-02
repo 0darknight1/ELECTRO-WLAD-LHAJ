@@ -1,0 +1,43 @@
+/* Import/export actions in the relevant admin listing. No JavaScript needed. */
+.catalog-action-buttons{display:flex;flex-wrap:wrap;align-items:center;gap:10px;position:relative}
+.catalog-import-dropdown{position:relative}
+.catalog-import-dropdown > summary{cursor:pointer;list-style:none;user-select:none;white-space:nowrap}
+.catalog-import-dropdown > summary::-webkit-details-marker{display:none}
+.catalog-import-dropdown[open] > summary{background:#ffeaee;border-color:#cf1f3c;color:#7e1830}
+.catalog-export-form{display:inline-flex;margin:0}
+.catalog-export-form .btn{white-space:nowrap}
+.catalog-transfer-panel{position:absolute;top:calc(100% + 12px);right:0;z-index:150;min-width:360px;width:min(430px,calc(100vw - 32px));padding:22px;border:1px solid #f8c9d3;border-radius:16px;background:#fff;box-shadow:0 22px 50px rgba(2,50,82,.18);color:#1f1b1d}
+.catalog-transfer-panel h3{margin:0 0 8px;font-size:18px;color:#1f1b1d}
+.catalog-transfer-panel p{font-size:12px;line-height:1.6;margin:8px 0 12px}
+.catalog-import-form label{display:block;margin:12px 0;font-size:12px}
+.catalog-import-form input[type=file]{display:block;width:100%;margin-top:6px;font-size:12px}
+.catalog-import-form .catalog-import-simulation{display:flex;align-items:center;gap:10px;font-weight:500}
+.catalog-import-form .catalog-import-simulation input{width:auto;margin:0}
+.catalog-import-footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.catalog-import-footer a{color:#b91c38;text-decoration:underline;font-weight:600;font-size:12px}
+.catalog-transfer-panel .catalog-import-hint{border-top:1px solid #fff4f6;padding-top:12px;margin-top:14px;color:#68484e}
+@media(max-width:700px){.catalog-action-buttons{width:100%;gap:8px}.catalog-transfer-panel{position:fixed;top:110px;left:16px;right:16px;min-width:0;width:auto;max-height:70vh;overflow:auto}.catalog-action-buttons .btn{font-size:11px;padding:10px}}
+
+/* Refined visual system: white + red and white + black, matching SDBO Market */
+.catalog-page-heading h2{margin:5px 0 7px;letter-spacing:-.035em;color:#1f1b1d}
+.catalog-page-heading p{margin:0;color:#8d626b;font-size:13px}
+.catalog-kicker{font-size:10px;color:#b91c38;letter-spacing:1.5px;font-weight:800}
+.catalog-action-buttons{gap:9px}
+.catalog-action-buttons .btn{border-radius:10px;box-shadow:0 1px 2px rgba(2,48,78,.04);font-weight:700}
+.catalog-import-dropdown > summary{display:inline-flex;align-items:center;gap:9px}
+.catalog-transfer-panel{width:min(475px,calc(100vw - 30px));padding:0;overflow:hidden;border-color:#f8c9d3;box-shadow:0 25px 75px rgba(7,89,133,.17)}
+.catalog-transfer-panel .catalog-transfer-heading{display:flex;gap:12px;align-items:center;background:#fff4f5;padding:19px 21px;border-bottom:1px solid #fae0e5}
+.catalog-transfer-symbol{width:39px;height:39px;display:grid;place-items:center;background:#cf1f3c;border-radius:12px;color:#fff;font-size:24px;font-weight:bold}
+.catalog-transfer-heading h3{font-size:17px;margin:0 0 3px;color:#1f1b1d}
+.catalog-transfer-heading p{font-size:11px;color:#68484e;line-height:1.5;margin:0}
+.catalog-transfer-panel .catalog-import-form{padding:18px 21px 8px}
+.catalog-import-form input[type=file]{border:1px dashed #f1a1b1;background:#fffbfc;border-radius:10px;padding:13px;width:100%}
+.catalog-import-form .catalog-import-simulation{padding:11px 12px;border-radius:10px;background:#fffbfc;color:#7e1830;line-height:1.5}
+.catalog-import-primary{width:100%;justify-content:center;background:#b91c38!important;border-color:#b91c38!important;color:white!important}
+.catalog-import-primary:hover{background:#911d36!important}
+.catalog-template-links{display:flex;flex-wrap:wrap;gap:8px;padding:12px 21px 2px}
+.catalog-template-links .catalog-small-label{width:100%;font-size:9px;font-weight:800;letter-spacing:1px;color:#8d626b}
+.catalog-template-links a{padding:8px 10px;border-radius:8px;border:1px solid #f8c9d3;font-size:11px;font-weight:700;color:#911d36;background:#fff4f5;text-decoration:none}
+.catalog-template-links a:hover{background:#fae0e5}
+.catalog-transfer-panel .catalog-import-hint{margin:12px 21px 17px;padding:12px 0 0;font-size:11px;line-height:1.6}
+@media(max-width:850px){.catalog-action-buttons{margin-top:10px}.catalog-transfer-panel{right:auto;left:0}}
